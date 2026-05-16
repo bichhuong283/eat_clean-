@@ -1,0 +1,8 @@
+{
+  "name": "Eat Clean VN",
+  "description": "A professional nutrition and health tracking application for the Vietnamese community, featuring calorie counting, macro tracking, and trend analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
